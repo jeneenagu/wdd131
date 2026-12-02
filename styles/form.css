@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4EFF6;
+    color: #333333;
+    padding: 20px;
+}
+
+header {
+    background-color: #351044;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 450px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+}
+
+main {
+    max-width: 450px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form>label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+fieldset {
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+}
+
+.rating-option {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+}
+
+.feature-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #351044;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+input[type="submit"] {
+    background-color: #351044;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #542363;
+}
+
+footer {
+    background-color: #351044;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    max-width: 450px;
+    margin: 20px auto;
+}
