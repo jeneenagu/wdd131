@@ -104,6 +104,20 @@ input[type="submit"]:hover {
     background-color: #542363;
 }
 
+@media screen and (max-width: 500px) {
+    body {
+        padding: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .rating-option {
+        margin: 5px;
+    }
+}
+
 footer {
     background-color: #351044;
     color: white;
