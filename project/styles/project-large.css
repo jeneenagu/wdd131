@@ -14,15 +14,7 @@
         display: block;
     }
     
-    .hero {
-        display: flex;
-        align-items: center;
-        gap: 25px;
-    }
     
-    .hero img {
-        width: 50%;
-    }
     
     .cards {
         grid-template-columns: repeat(3, 1fr);
