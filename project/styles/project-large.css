@@ -1,0 +1,17 @@
+@media screen and (min-width: 800px) {
+    #menu {
+        display: none;
+    }
+
+    .navigation {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        gap: 30px;
+    }
+
+    .navigation li {
+        display: block;
+    }
+
+}

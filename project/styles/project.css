@@ -1,0 +1,93 @@
+:root {
+    --primary-color: #553477;
+    --background-color: #E8EAED;
+    --secondary-color: #8CBFD6;
+    --text-color: #34313A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+header,
+footer {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    text-align: center;
+    padding: 20px 10px;
+}
+
+#menu {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--secondary-color);
+    padding: 0.25rem;
+}
+
+#menu::before {
+    content: "≡";
+}
+
+.navigation a:hover,
+.navigation a:active {
+    color: var(--secondary-color);
+    display: flex;
+    text-decoration: underline;
+}
+
+.navigation.show {
+    display: flex;
+}
+
+.navigation li {
+    display: block;
+    text-align: center;
+}
+
+#menu.open::before {
+    content: "X";
+}
+
+.navigation a {
+    color: var(--background-color);
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display';
+}
+
+h1 {
+    color: var(--background-color);                
+}
+
+main {
+    margin: 20px auto;
+    padding: 40px;
+}
+
+h2 {
+    color: var(--primary-color);
+    display: table;
+    border-bottom: 5px solid var(--secondary-color);
+    padding-top: 10px;
+    padding-bottom: 1px;
+}
