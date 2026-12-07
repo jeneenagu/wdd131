@@ -13,5 +13,26 @@
     .navigation li {
         display: block;
     }
+    
+    .hero {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+    
+    .hero img {
+        width: 50%;
+    }
+    
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .discipline img, .skater img {
+        width: 220px;
+        float: left;
+        margin-right: 20px;
+        margin-bottom: 10px;
+    }
 
 }
