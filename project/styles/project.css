@@ -38,16 +38,19 @@ footer {
 #menu::before {
     content: "≡";
 }
-
-.navigation a:hover,
-.navigation a:active {
-    color: var(--secondary-color);
-    display: flex;
-    text-decoration: underline;
+.navigation {
+    display: none;
+    flex-direction: column;
 }
 
 .navigation.show {
     display: flex;
+}
+
+.navigation a:hover,
+.navigation a:active {
+    color: var(--secondary-color);
+    text-decoration: underline;
 }
 
 .navigation li {
@@ -65,7 +68,6 @@ footer {
 }
 
 nav ul {
-    display: flex;
     list-style-type: none;
 }
 

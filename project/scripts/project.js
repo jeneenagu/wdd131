@@ -42,74 +42,77 @@ const interestResult = document.querySelector("#interest-result");
 const factButton = document.querySelector("#fact-button");
 const skatingFact = document.querySelector("#skating-fact");
 
-// Populate the interest options
-function displayInterests() {
-    interests.forEach((interest) => {
-        const option = document.createElement("option");
-        option.value = interest.value;
-        option.textContent = interest.name;
-        interestSelect.appendChild(option);
-    });
-}
-
-// Display the selected interest
-function showInterest(interest) {
-    if (interest) {
-        interestResult.textContent = `You selected ${interest.name}. ${interest.description}`;
-    } else {
-        interestResult.textContent = "Please select an interest first.";
+if (interestForm && interestSelect && interestResult && factButton && skatingFact) {
+    // Populate the interest options
+    function displayInterests() {
+        interests.forEach((interest) => {
+            const option = document.createElement("option");
+            option.value = interest.value;
+            option.textContent = interest.name;
+            interestSelect.appendChild(option);
+        });
     }
-}
 
-// Save the visitor's choice
-function saveInterest(interest) {
-    localStorage.setItem("skatingInterest", interest.value);
-}
-
-// Retrieve the saved choice
-function loadInterest() {
-    const savedInterest = localStorage.getItem("skatingInterest");
-
-    if (savedInterest) {
-        const interest = interests.find((item) => item.value === savedInterest);
-
+    // Display the selected interest
+    function showInterest(interest) {
         if (interest) {
-            interestSelect.value = interest.value;
-            showInterest(interest);
+            interestResult.textContent = `You selected ${interest.name}. ${interest.description}`;
+        } else {
+            interestResult.textContent = "Please select an interest first.";
         }
     }
-}
 
-// Display a random skating fact
-function showRandomFact() {
-    const randomIndex = Math.floor(Math.random() * skatingFacts.length);
-    skatingFact.textContent = skatingFacts[randomIndex];
-}
-
-// Listen for form submission
-interestForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const selectedValue = interestSelect.value;
-    const selectedInterest = interests.find(
-        (interest) => interest.value === selectedValue
-    );
-
-    if (selectedInterest) {
-        showInterest(selectedInterest);
-        saveInterest(selectedInterest);
-    } else {
-        showInterest(null);
+    // Save the visitor's choice
+    function saveInterest(interest) {
+        localStorage.setItem("skatingInterest", interest.value);
     }
-});
 
-// Listen for the fact button
-factButton.addEventListener("click", showRandomFact);
+    // Retrieve the saved choice
+    function loadInterest() {
+        const savedInterest = localStorage.getItem("skatingInterest");
 
-// Run functions when the page loads
-displayInterests();
-loadInterest();
-showRandomFact();
+        if (savedInterest) {
+            const interest = interests.find((item) => item.value === savedInterest);
+
+            if (interest) {
+                interestSelect.value = interest.value;
+                showInterest(interest);
+            }
+        }
+    }
+
+    // Display a random skating fact
+    function showRandomFact() {
+        const randomIndex = Math.floor(Math.random() * skatingFacts.length);
+        skatingFact.textContent = skatingFacts[randomIndex];
+    }
+
+    // Listen for form submission
+    interestForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const selectedValue = interestSelect.value;
+        const selectedInterest = interests.find(
+            (interest) => interest.value === selectedValue
+        );
+
+        if (selectedInterest) {
+            showInterest(selectedInterest);
+            saveInterest(selectedInterest);
+        } else {
+            showInterest(null);
+        }
+    });
+
+    // Listen for the fact button
+    factButton.addEventListener("click", showRandomFact);
+
+    // Run functions when the page loads
+    displayInterests();
+    loadInterest();
+    showRandomFact();
+
+}
 
 const currentyear = new Date().getFullYear();
 
